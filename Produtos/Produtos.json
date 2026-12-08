@@ -1,0 +1,32 @@
+[
+    {   
+        "name":"Caneta Esferografica",
+        "image":"Produtos/imagens/caneta.jpg"
+    },
+
+    {   
+        "name":"Papel",
+        "image":"Produtos/imagens/papel.jpg"
+    },
+
+    {   
+        "name":"teste3",
+        "image":"Produtos/imagens/placeholder.png"
+    },
+
+    {   
+        "name":"teste4",
+        "image":"Produtos/imagens/tesoura.jpg"
+    },
+
+    {   
+        "name":"teste5",
+        "image":"Produtos/imagens/placeholder.png"
+    },
+
+    {   
+        "name":"teste6",
+        "image":"Produtos/imagens/placeholder.png"
+    }
+
+]

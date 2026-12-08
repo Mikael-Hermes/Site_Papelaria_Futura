@@ -3,7 +3,7 @@ import Hero from '../components/Hero'
 import SobreNos from '../components/SobreNosTexto'
 import OpenCloseSection from '../components/OpenCloseSection'
 import CardLocalizacao from '../components/CardLocalizacao'
-
+import logo from "../assets/LOGO FUTURA.png"
 
 export const Route = createFileRoute('/')({
   component: RouteComponent,
@@ -24,9 +24,9 @@ function RouteComponent() {
       </div>
 
       <section>
-        <OpenCloseSection extraClass='h-96' title='Produtos' link='/produtos' image='src/assets/LOGO FUTURA.png'></OpenCloseSection>
-        <OpenCloseSection extraClass='h-96' title='Serviços' link='/servicos' image='src/assets/LOGO FUTURA.png'></OpenCloseSection>
-        <OpenCloseSection extraClass='h-96' title='Contato' link='/contatos' image='src/assets/LOGO FUTURA.png'></OpenCloseSection>
+        <OpenCloseSection extraClass='h-96' title='Produtos' link='/produtos' image={logo}></OpenCloseSection>
+        <OpenCloseSection extraClass='h-96' title='Serviços' link='/servicos' image={logo}></OpenCloseSection>
+        <OpenCloseSection extraClass='h-96' title='Contato' link='/contatos' image={logo}></OpenCloseSection>
       </section>
       
       <div className='bg-base-dark-bg p-32 flex justify-center'>

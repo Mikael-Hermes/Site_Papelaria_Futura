@@ -2,8 +2,8 @@ import Logo from "./Logo"
 
 function Footer() {
     return (
-        <footer className=" bg-mist-950 text-mist-50 text-left">
-            <div className="mx-8 grid grid-cols-4 gap-4 pt-4">
+        <footer className="  text-mist-50 text-left">
+            <div className="px-8 grid grid-cols-4 gap-4 pt-4 bg-mist-950">
                 <div><Logo imgClass="w-64" /></div>
                 <div>Horários</div>
                 <div>Contato</div>
@@ -16,8 +16,12 @@ function Footer() {
                 <div></div>
                 <div></div>
 
-
             </div>
+
+            <div className="bg-black text-center p-4">
+                 © 2026 Papelaria Futura. Todos os direitos reservados. | Desenvolvido por Mikael Hermes.
+            </div>
+
         </footer>
     )
 }
